@@ -1,0 +1,29 @@
+/* Global styles */
+* { box-sizing: border-box; }
+
+/* Override JointJS+ default paper background for dark mode */
+.joint-paper {
+  background-color: #12151a;
+}
+
+/* Stencil styling */
+.joint-stencil {
+  background: #1a1e28;
+  border: none;
+}
+
+.joint-stencil .group-label {
+  background: #232838;
+  color: #8090b0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 10px;
+  border-bottom: 1px solid #2a3040;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #1a1e28; }
+::-webkit-scrollbar-thumb { background: #3a4460; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #4a5470; }
